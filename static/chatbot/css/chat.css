@@ -1,0 +1,80 @@
+/* static/chatbot/css/chat.css */
+#chat-toggle { display:none; }
+.chat-button {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  background: #0b6cff;
+  color: #fff;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 18px rgba(10,10,10,0.2);
+  z-index: 9999;
+  cursor: pointer;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+.chat-panel {
+  position: fixed;
+  right: 20px;
+  bottom: 90px;
+  width: 340px;
+  max-height: 70vh;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+  overflow: hidden;
+  transform: scale(0.95);
+  opacity: 0;
+  visibility: hidden;
+  transition: all .18s ease;
+  z-index: 9998;
+  display: flex;
+  flex-direction: column;
+}
+
+#chat-toggle:checked + label + .chat-panel {
+  transform: scale(1);
+  opacity: 1;
+  visibility: visible;
+}
+
+.chat-panel .messages {
+  padding: 12px;
+  height: 380px;
+  overflow-y: auto;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  background: #fafafa;
+}
+
+.msg { padding:8px 12px; border-radius:12px; max-width:80%; word-wrap:break-word; }
+.msg.user { align-self:flex-end; background:#e6f0ff; }
+.msg.bot { align-self:flex-start; background:#f1f1f1; }
+
+.chat-panel form {
+  display:flex;
+  gap:8px;
+  padding:12px;
+  border-top:1px solid #eee;
+}
+.chat-panel textarea, .chat-panel input[type="text"] {
+  flex:1;
+  resize:none;
+  padding:8px;
+  border-radius:8px;
+  border:1px solid #ddd;
+}
+.chat-panel button {
+  background:#0b6cff;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:8px;
+  cursor:pointer;
+}

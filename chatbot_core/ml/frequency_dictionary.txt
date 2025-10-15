@@ -1,0 +1,10 @@
+hola 100
+municipalidad 90
+tramite 80
+pago 80
+impuesto 75
+arbitrios 70
+predial 60
+documento 60
+gracias 50
+adios 40

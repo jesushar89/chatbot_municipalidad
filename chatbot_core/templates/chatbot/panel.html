@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Chatbot Municipal</title>
+    <link rel="stylesheet" href="{% static 'chatbot/css/chat.css' %}">
+</head>
+<body>
+
+<input type="checkbox" id="chat-toggle">
+<label for="chat-toggle" class="chat-button">💬</label>
+
+<div class="chat-panel">
+    <div class="messages">
+        {% for msg in messages %}
+            <div class="msg {{ msg.sender }}">
+                <div class="bubble">{{ msg.text }}</div>
+            </div>
+        {% empty %}
+            <p style="text-align:center;color:#777;">No hay mensajes todavía. ¡Empieza a chatear! 💬</p>
+        {% endfor %}
+    </div>
+
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.text }}
+        <button type="submit">Enviar</button>
+    </form>
+</div>
+
+</body>
+</html>

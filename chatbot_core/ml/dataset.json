@@ -1,0 +1,115 @@
+{
+  "saludo": {
+    "preguntas": [
+      "hola", "holaa", "ola", "holis", "buenas", "buenas tardes", "buenos dias", 
+      "wenas", "que tal", "como estas", "holaaa chatbot", "buen dia", "hola municipalidad",
+      "buenas noches", "ola k ase", "saludos", "holaaa :)", "hey", "alo", "holi"
+    ],
+    "respuestas": [
+      "¡Hola! 😊 ¿En qué puedo ayudarte hoy?",
+      "¡Buen día! ¿Qué trámite deseas realizar?",
+      "¡Hola! Bienvenido al portal municipal.",
+      "¡Saludos! 👋 Cuéntame, ¿qué trámite te interesa consultar?"
+    ]
+  },
+
+  "horario": {
+    "preguntas": [
+      "cuál es el horario de atención", "a qué hora atienden", "cuando están abiertos", 
+      "horario municipalidad", "horario de oficina", "hora de atencion", "hasta que hora abren",
+      "de lunes a viernes atienden?", "cuándo cierran", "me podrias decir el horario?"
+    ],
+    "respuestas": [
+      "Atendemos de lunes a viernes de 8:00 a.m. a 5:00 p.m.",
+      "Nuestro horario de atención es de lunes a viernes, de 8 a.m. a 5 p.m.",
+      "Puedes visitarnos de lunes a viernes de 8:00 a 17:00 horas.",
+      "La municipalidad atiende de 8 de la mañana a 5 de la tarde, de lunes a viernes."
+    ]
+  },
+
+  "pagos": {
+    "preguntas": [
+      "donde pago mis arbitrios", "cómo pagar mis impuestos", "quiero pagar mi predial", 
+      "donde se pagan los tributos", "pagar mis tributos", "como puedo pagar mis arbitrios",
+      "quiero pagar mis impuestos", "donde hago el pago", "pagos en linea", "pagar desde casa",
+      "como pagar en la web", "como pago mi impuesto", "no se donde pagar", "pago arbitrios online"
+    ],
+    "respuestas": [
+      "Puedes realizar tus pagos en línea desde el portal municipal o en caja central.",
+      "Los pagos se hacen en la sección de Pagos y Tributos del portal o directamente en la municipalidad.",
+      "También puedes pagar en agentes autorizados o desde la web municipal.",
+      "Puedes ingresar al portal de pagos en línea o acercarte a la caja de la municipalidad."
+    ]
+  },
+
+  "predial": {
+    "preguntas": [
+      "cómo pago mi impuesto predial", "quiero pagar mi predial", "predial atrasado", 
+      "cuánto debo pagar de predial", "mi impuesto predial", "consultar deuda predial", 
+      "como saber si debo predial", "no me deja pagar el predial", "donde consulto mi predial",
+      "predial municipalidad"
+    ],
+    "respuestas": [
+      "Puedes pagar tu impuesto predial en línea o en las oficinas de recaudación.",
+      "Consulta tu deuda predial en el portal municipal o acercándote a la oficina de caja.",
+      "Puedes ingresar con tu DNI o código de contribuyente en la web municipal para ver el monto.",
+      "El pago predial se realiza cada año y puedes hacerlo en la sección de tributos municipales."
+    ]
+  },
+
+  "arbitrios": {
+    "preguntas": [
+      "cuánto debo pagar de arbitrios", "consultar arbitrios", "arbitrios pendientes", 
+      "quiero saber mis arbitrios", "como saber cuanto debo", "no pague mis arbitrios", 
+      "deuda arbitrios", "arbitrios municipales", "pagos arbitrios atrasados", "donde veo mis arbitrios"
+    ],
+    "respuestas": [
+      "Puedes consultar tus arbitrios en la página oficial de la municipalidad o acercarte a caja.",
+      "Accede al portal de la municipalidad e ingresa tu DNI para revisar tus arbitrios.",
+      "Los arbitrios se pagan mensualmente o de forma anual en la sección de pagos municipales.",
+      "Puedes revisar tus arbitrios pendientes desde la web municipal o presencialmente."
+    ]
+  },
+
+  "certificados": {
+    "preguntas": [
+      "necesito un certificado de domicilio", "como saco un certificado de domicilio", 
+      "donde tramito mi certificado de domicilio", "quiero mi certificado domiciliario", 
+      "certificado de domicilio urgente", "tramite certificado domicilio", "sacar certificado domicilio",
+      "como obtener certificado de domicilio", "documento de domicilio", "necesito domicilio certificado"
+    ],
+    "respuestas": [
+      "Puedes tramitar tu certificado de domicilio en la oficina de registros civiles o desde la web municipal.",
+      "Ingresa a la sección de trámites y selecciona 'Certificado de Domicilio'.",
+      "También puedes acercarte a la oficina de atención al ciudadano con tu DNI.",
+      "El trámite puede hacerse en línea o presencialmente según tu distrito."
+    ]
+  },
+
+  "quejas": {
+    "preguntas": [
+      "quiero presentar una queja", "como hago un reclamo", "no estoy conforme con el servicio", 
+      "presentar queja", "donde puedo reclamar", "reclamo por servicio municipal", 
+      "buzon de quejas", "quiero reportar un problema", "me atendieron mal", "hacer reclamo"
+    ],
+    "respuestas": [
+      "Puedes registrar tu queja en la oficina de atención al ciudadano o en el buzón virtual.",
+      "Ingresa al portal municipal y selecciona la opción 'Libro de Reclamaciones'.",
+      "Tu opinión es importante. Puedes presentar tu queja en línea o presencialmente.",
+      "Para reclamos, dirígete a atención al ciudadano o utiliza el formulario virtual."
+    ]
+  },
+
+  "despedida": {
+    "preguntas": [
+      "gracias", "adiós", "hasta luego", "nos vemos", "chau", "muchas gracias", "ok gracias", 
+      "gracias por la info", "bye", "me ayudaste mucho", "adiosito", "nos hablamos", "te cuidas"
+    ],
+    "respuestas": [
+      "¡De nada! 😊 Me alegra haberte ayudado.",
+      "Hasta luego, que tengas un excelente día.",
+      "Gracias por usar el chatbot municipal. ¡Vuelve pronto!",
+      "¡Nos vemos! 👋 Cuídate mucho."
+    ]
+  }
+}
