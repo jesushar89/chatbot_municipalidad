@@ -1,0 +1,18 @@
+# Web Framework
+flask==2.3.2
+
+# Base de Datos
+mysql-connector-python==8.0.33
+
+# API y Requests
+requests==2.31.0
+huggingface_hub==0.16.4
+python-dotenv==1.0.0
+
+# Sistema RAG - Búsqueda Semántica
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+numpy==1.24.3
+
+# Utilidades
+tqdm==4.66.1
