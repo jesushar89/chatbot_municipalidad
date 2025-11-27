@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Municipalidad Distrital de El Tambo{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <!-- Header de la página -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="{{ url_for('static', filename='Logo_MDT.png') }}" alt="Municipalidad Distrital de El Tambo" class="logo-img">
+                <div class="logo-text">
+                    <h1>Municipalidad Distrital de El Tambo</h1>
+                    <p>Con honestidad y transparencia</p>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="{{ url_for('home') }}">Inicio</a>
+                <a href="{{ url_for('servicios') }}">Servicios</a>
+                <a href="{{ url_for('tramites') }}">Trámites</a>
+                <a href="{{ url_for('noticias') }}">Noticias</a>
+                <a href="{{ url_for('transparencia') }}">Transparencia</a>
+                <a href="{{ url_for('contacto') }}">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    {% block content %}
+    {% endblock %}
+
+    <!-- Footer -->
+    <footer id="contacto-footer" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>📞 (064) 123-4567</p>
+                    <p>📧 info@municipalidadeltambo.gob.pe</p>
+                    <p>📍 Av. Mariscal Castilla N° 1920, El Tambo</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Horario de Atención</h4>
+                    <p>Lunes a Viernes: 8:00 AM - 5:00 PM</p>
+                    <p>Sábados: 8:00 AM - 1:00 PM</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <a href="{{ url_for('home') }}">Inicio</a>
+                    <a href="{{ url_for('servicios') }}">Servicios</a>
+                    <a href="{{ url_for('tramites') }}">Trámites</a>
+                    <a href="{{ url_for('noticias') }}">Noticias</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Municipalidad Distrital de El Tambo - Con honestidad y transparencia</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <!-- Botón flotante -->
+    <div id="chat-button">💬</div>
+
+    <!-- Ventana del chat (inicialmente oculta) -->
+    <div id="chat-window" class="hidden">
+        <div class="chat-header">
+            <span>Asistente Virtual MDT</span>
+            <div class="header-buttons">
+                <button id="btn-calificar" class="btn-calificar-experiencia" title="Calificar mi experiencia">⭐ Calificar</button>
+                <button id="limpiar-btn" title="Nueva conversación" style="background: transparent; border: none; color: white; cursor: pointer; font-size: 18px; margin-right: 10px;">🔄</button>
+                <button id="close-chat">✖</button>
+            </div>
+        </div>
+
+        <!-- Menú de opciones inicial -->
+        <div id="menu-options" class="menu-options">
+            <h3>Seleccione una opción:</h3>
+            <button class="menu-btn" data-option="Pago y Tributos">💰 Pagos y Tributos</button>
+            <button class="menu-btn" data-option="Trámites y Licencias">📄 Trámites y Licencias</button>
+            <button class="menu-btn" data-option="Consultas de Expediente">📂 Consultas de Expediente</button>
+        </div>
+
+        <!-- Chat (inicialmente oculto hasta que elija opción) -->
+        <div id="chat-container" class="hidden">
+            <div id="chat-box"></div>
+            <div class="input-container">
+                <input type="text" id="user-input" placeholder="Escribe un mensaje...">
+                <button id="send-btn">Enviar</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

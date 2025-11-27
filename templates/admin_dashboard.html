@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Municipalidad de El Tambo</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='admin_dashboard.css') }}">
+    <!-- Chart.js para gráficos -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body class="dashboard-body">
+    <!-- Navbar -->
+    <nav class="dashboard-navbar">
+        <div class="navbar-brand">
+            <h1>Dashboard Admin</h1>
+            <p>Municipalidad de El Tambo</p>
+        </div>
+        <div class="navbar-user">
+            <span>Bienvenido, <strong>{{ admin_nombre }}</strong></span>
+            <button onclick="logout()" class="btn-logout">Cerrar Sesión</button>
+        </div>
+    </nav>
+
+    <!-- Contenedor principal -->
+    <div class="dashboard-container">
+
+        <!-- Tarjetas de métricas principales (KPIs) -->
+        <div class="metrics-row">
+            <div class="metric-card">
+                <div class="metric-icon">📊</div>
+                <div class="metric-content">
+                    <h3 id="total-conversaciones">-</h3>
+                    <p>Conversaciones (30d)</p>
+                </div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-icon">👥</div>
+                <div class="metric-content">
+                    <h3 id="usuarios-unicos">-</h3>
+                    <p>Usuarios Únicos</p>
+                </div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-icon">⭐</div>
+                <div class="metric-content">
+                    <h3 id="satisfaccion-promedio">-</h3>
+                    <p>Satisfacción Promedio</p>
+                </div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-icon">⚡</div>
+                <div class="metric-content">
+                    <h3 id="tiempo-promedio">-</h3>
+                    <p>Tiempo Respuesta</p>
+                </div>
+            </div>
+
+            <div class="metric-card">
+                <div class="metric-icon">📅</div>
+                <div class="metric-content">
+                    <h3 id="consultas-hoy">-</h3>
+                    <p>Consultas Hoy</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gráficos principales -->
+        <div class="charts-row">
+            <!-- Gráfico de tendencias -->
+            <div class="chart-card">
+                <h3>Tendencias Diarias (30 días)</h3>
+                <canvas id="chartTendencias"></canvas>
+            </div>
+
+            <!-- Gráfico de distribución de fuentes -->
+            <div class="chart-card">
+                <h3>Distribución de Fuentes de Respuesta</h3>
+                <canvas id="chartFuentes"></canvas>
+            </div>
+        </div>
+
+        <!-- Gráficos secundarios -->
+        <div class="charts-row">
+            <!-- Gráfico de categorías -->
+            <div class="chart-card">
+                <h3>Categorías Más Consultadas</h3>
+                <canvas id="chartCategorias"></canvas>
+            </div>
+
+            <!-- Gráfico de satisfacción por hora -->
+            <div class="chart-card">
+                <h3>Satisfacción por Hora del Día</h3>
+                <canvas id="chartHoras"></canvas>
+            </div>
+        </div>
+
+        <!-- Tablas de datos -->
+        <div class="tables-row">
+            <!-- Top preguntas frecuentes -->
+            <div class="table-card">
+                <h3>Top 10 Preguntas Frecuentes</h3>
+                <div class="table-container">
+                    <table id="tableTopPreguntas">
+                        <thead>
+                            <tr>
+                                <th>Pregunta</th>
+                                <th>Veces</th>
+                                <th>Satisfacción</th>
+                                <th>Fuente</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="4" class="loading">Cargando datos...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Preguntas que necesitan mejora -->
+            <div class="table-card">
+                <h3>Preguntas que Necesitan Mejora</h3>
+                <div class="table-container">
+                    <table id="tablePreguntasMejorar">
+                        <thead>
+                            <tr>
+                                <th>Pregunta</th>
+                                <th>Veces</th>
+                                <th>Satisfacción</th>
+                                <th>Modelo</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="4" class="loading">Cargando datos...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='admin_dashboard.js') }}"></script>
+</body>
+</html>

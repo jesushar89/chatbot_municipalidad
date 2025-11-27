@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Noticias - Municipalidad Distrital de El Tambo{% endblock %}
+
+{% block content %}
+<main class="main-content" style="margin-top: 100px;">
+    <section class="news">
+        <div class="container">
+            <h2>Últimas Noticias</h2>
+            <div class="news-grid">
+                <!-- Noticia 1 -->
+                <div class="news-card">
+                    <img src="{{ url_for('static', filename='img/noticia_parque.jpg') }}" alt="Inauguración del Nuevo Parque Zonal">
+                    <div class="news-card-content">
+                        <h3>Inauguración del Nuevo Parque Zonal</h3>
+                        <p class="date">15 de Octubre, 2025</p>
+                        <p>Con la presencia del alcalde y los vecinos, se inauguró el nuevo parque que beneficiará a más de 5,000 familias del distrito.</p>
+                        <a href="#" class="read-more">Leer más &rarr;</a>
+                    </div>
+                </div>
+                <!-- Noticia 2 -->
+                <div class="news-card">
+                    <img src="{{ url_for('static', filename='img/noticia_vacunacion.jpeg') }}" alt="Imagen de la noticia 2">
+                    <div class="news-card-content">
+                        <h3>Campaña de Vacunación Gratuita contra la Influenza</h3>
+                        <p class="date">12 de Octubre, 2025</p>
+                        <p>La municipalidad, en coordinación con el centro de salud, lanza una campaña de vacunación para niños y adultos mayores.</p>
+                        <a href="#" class="read-more">Leer más &rarr;</a>
+                    </div>
+                </div>
+                <!-- Noticia 3 -->
+                <div class="news-card">
+                    <img src="{{ url_for('static', filename='img/noticia_concurso.jpeg') }}" alt="Imagen de la noticia 3">
+                    <div class="news-card-content">
+                        <h3>Concurso de Talentos "El Tambo Tiene Talento"</h3>
+                        <p class="date">10 de Octubre, 2025</p>
+                        <p>Se abren las inscripciones para el concurso anual de talentos. ¡Participa y demuestra tus habilidades artísticas!</p>
+                        <a href="#" class="read-more">Leer más &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+{% endblock %}

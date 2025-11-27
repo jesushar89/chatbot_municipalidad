@@ -1,0 +1,116 @@
+{% extends "base.html" %}
+
+{% block title %}Inicio - Municipalidad Distrital de El Tambo{% endblock %}
+
+{% block content %}
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero" style="margin-top: 80px;"> <!-- Ajuste de margen para cabecera fija -->
+        <div class="container">
+            <div class="hero-content">
+                <h2>Audiencia Pública de Rendición de Cuentas II-2025</h2>
+                <div class="event-info">
+                    <div class="event-date">
+                        <div class="date-number">27</div>
+                        <div class="date-month">setiembre</div>
+                        <div class="date-time">9:00 a.m.</div>
+                    </div>
+                    <div class="event-location">
+                        <p>Coliseo del Colegio Salesiano Santa Rosa</p>
+                    </div>
+                </div>
+                <div class="inscripciones">
+                    <h3>Inscripciones</h3>
+                    <p>27 de setiembre del 2025</p>
+                    <p><strong>Subgerencia de Recursos Humanos</strong><br>
+                    Av. Mariscal Castilla N° 1920</p>
+                    <button class="btn-inscribete">Inscríbete Aquí</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Enlaces Rápidos -->
+    <section class="quick-links">
+        <div class="container">
+            <div class="links-grid">
+                <a href="#" class="link-card">
+                    <span>📰</span>
+                    <span>NOTICIAS</span>
+                </a>
+                <a href="#" class="link-card">
+                    <span>📋</span>
+                    <span>DOCUMENTOS NORMATIVOS</span>
+                </a>
+                <a href="{{ url_for('libro_reclamaciones') }}" class="link-card">
+                    <span>📖</span>
+                    <span>LIBRO DE RECLAMACIONES</span>
+                </a>
+                <a href="#" class="link-card">
+                    <span>🔍</span>
+                    <span>PORTAL DE TRANSPARENCIA</span>
+                </a>
+                <a href="#" class="link-card">
+                    <span>📊</span>
+                    <span>SEGUIMIENTO DE TRÁMITES</span>
+                </a>
+                <a href="#" class="link-card">
+                    <span>🚨</span>
+                    <span>DENUNCIAS CIUDADANAS</span>
+                </a>
+                <a href="#" class="link-card">
+                    <span>🏢</span>
+                    <span>PROYECTO EX FUNDO LA LORA</span>
+                </a>
+                <a href="#" class="link-card">
+                    <span>📬</span>
+                    <span>MESA PARTES VIRTUAL</span>
+                </a>
+                <a href="#" class="link-card">
+                    <span>⚠️</span>
+                    <span>AVISO DE SANCAMIENTO FÍSICO LEGAL</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <h2>Nuestros Servicios Municipales</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>💰 Pagos y Tributos</h3>
+                    <p>Realiza tus pagos municipales de manera rápida y segura</p>
+                    <ul>
+                        <li>Impuesto predial</li>
+                        <li>Licencias de funcionamiento</li>
+                        <li>Arbitrios municipales</li>
+                        <li>Serenazgo</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <h3>📄 Trámites y Licencias</h3>
+                    <p>Gestiona tus trámites municipales en línea</p>
+                    <ul>
+                        <li>Licencia de construcción</li>
+                        <li>Permisos comerciales</li>
+                        <li>Autorizaciones varias</li>
+                        <li>Certificados</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <h3>📂 Consultas de Expediente</h3>
+                    <p>Consulta el estado de tus expedientes</p>
+                    <ul>
+                        <li>Seguimiento en tiempo real</li>
+                        <li>Descarga de documentos</li>
+                        <li>Notificaciones automáticas</li>
+                        <li>Historial completo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock %}
